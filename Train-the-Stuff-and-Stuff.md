@@ -32,3 +32,8 @@ This will download the model from huggingface. Once it's done downloading that's
 ## Datasets:
 
 <https://github.com/CoffeeVampir3/ez-trainer/wiki/Datasets-Overview>
+
+## Settings:
+
+A brief overview of the settings here, note that this is not a guide on how to select parameters, only a general overview of what they are:
+<https://github.com/CoffeeVampir3/ez-trainer/wiki/Settings>
