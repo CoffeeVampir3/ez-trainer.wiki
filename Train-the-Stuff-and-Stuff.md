@@ -37,3 +37,7 @@ This will download the model from huggingface. Once it's done downloading that's
 
 A brief overview of the settings here, note that this is not a guide on how to select parameters, only a general overview of what they are:
 <https://github.com/CoffeeVampir3/ez-trainer/wiki/Settings>
+
+## Slam that training button
+
+That's it, load the stuff and hit the button. This is not a quick process, your console will log the progress of training or any errors that might occur. Good luck!
