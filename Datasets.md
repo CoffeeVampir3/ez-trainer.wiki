@@ -1,4 +1,4 @@
-Currently datasets are supported for text completion, they should be formatted like this:
+Currently datasets are supported for text completion (more options will be coming soon) they should be formatted like this:
 
 Json Lines Format
 ```jsonl
