@@ -31,4 +31,4 @@ This will download the model from huggingface. Once it's done downloading that's
 
 ## Datasets:
 
-
+<https://github.com/CoffeeVampir3/ez-trainer/wiki/Datasets-Overview>
