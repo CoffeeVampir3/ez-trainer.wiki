@@ -33,10 +33,25 @@ This will download the model from huggingface. Once it's done downloading that's
 
 <https://github.com/CoffeeVampir3/ez-trainer/wiki/Datasets-Overview>
 
+Place datasets in the dataset folder. Waow!
+
+## Run Thing:
+
+To run the thing, navigate to the directory you cloned. It is the thing with `train_module.py` Run the thing
+
+`python train_module.py`
+
+It will start a gradio session, navigate to the url in the output, it will very likely be:
+`Running on local URL:  http://127.0.0.1:7860`
+
+This is a local gradio server that will run the training session.
+
 ## Settings:
 
 A brief overview of the settings here, note that this is not a guide on how to select parameters, only a general overview of what they are:
 <https://github.com/CoffeeVampir3/ez-trainer/wiki/Settings>
+
+See one of the examples for some idea of a starting point for training, this is not a process that can be explained simply or briefly, so for serious usage I'd deeply suggest seeking outside wisdom on machine-learning best practices.
 
 ## Slam that training button
 
