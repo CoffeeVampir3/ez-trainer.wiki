@@ -31,4 +31,4 @@ This will download the model from huggingface. Once it's done downloading that's
 
 ## Datasets:
 
-I know nothing about datasets or how they work, gotta do some research lol. Right now I am using some hacky scripts to chunk large chunks of texts into json [chunkifier](https://gist.github.com/CoffeeVampir3/0f482f6681c06721da9fcd9990caf6b7) once I have a better understanding of this I'll write the stuff.
+
