@@ -41,7 +41,7 @@ To run the thing, navigate to the directory you cloned. It is the thing with `tr
 
 `python train_module.py`
 
-It will start a gradio session, navigate to the url in the output, it will very likely be:
+It will start a gradio session, navigate to the url in the console output to get to the configuration server, it will very likely be:
 `Running on local URL:  http://127.0.0.1:7860`
 
 This is a local gradio server that will run the training session.
